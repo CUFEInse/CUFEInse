@@ -9,9 +9,9 @@
 ![license](https://img.shields.io/badge/License-Apache--2.0-blue.svg)
 
 ---
-[简体中文](./README.md) | [English](./docs/README_EN.md) 
+[简体中文](./README.md) | [English](./README_EN.md)
 
-[CUFEInse v2.0](docs/README_v2_zh_CN.md) | [CUFEInse v1.0](docs/README_zh_CN.md) | [CUFEInse v1.0 测评报告](docs/report_v1_zh_CN.md)
+[CUFEInse v2.0](../README_v2_zh_CN.md) | [CUFEInse v1.0](./README_zh_CN.md) | [CUFEInse v1.0 测评报告](./report_v1_zh_CN.md)
 </div>
 
 ---
@@ -106,7 +106,7 @@ v1.0 版本共收录 14,430  道高质量题目，题型涵盖单项选择、多
 ```
 
 ## 测评报告
-详细测评报告请点击[CUFEInse v1.0 测评报告](./docs/report_v1_zh_CN.md)
+详细测评报告请点击[CUFEInse v1.0 测评报告](./report_v1_zh_CN.md)
 ### 综合排名与分析
 基于综合得分，我们将参评模型分为三个梯队：
 
@@ -135,7 +135,7 @@ v1.0 版本共收录 14,430  道高质量题目，题型涵盖单项选择、多
 | **gpt-oss-120b** | 79.41 | 🟡 75.47 | 🟡 78.16 | 🟡 70.82 | 🟡 79.14 | 🟢 93.46 |
 | **Fin-R1** | 71.46 | 🔴 66.77 | 🟡 74.76 | 🔴 67.09 | 🔴 66.52 | 🟠 82.16 |
 
-<img src="./docs/images/v1/01_主要维度对比雷达图.png" alt="主要维度对比雷达图" style="width: 100%; height: auto; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+<img src="../images/v1/CN/01_主要维度对比雷达图.png" alt="主要维度对比雷达图" style="width: 100%; height: auto; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
 
 ### 关键发现与洞见
 1. 高质量领域模型优势显著：AntGroup Finix-S1(蚂蚁保险⼤模型)作为保险领域模型，在 5 ⼤维度中 4 项第⼀，1 项 (保险理论)第三，以 89.51 分位列综合第一，显示高质量的领域适配训练对保险⼤模型具有积极意义； 
