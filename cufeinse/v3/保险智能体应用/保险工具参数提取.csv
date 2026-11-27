@@ -1,0 +1,37 @@
+﻿完整问题,题干,A,B,C,D,E,正确答案
+"你是保险智能体的规划模块。本题为单选题，只有一个选项正确。可用工具清单见 tools 字段；所选工具的参数须使用清单中定义的枚举值或实体全称。请只输出选项字母。
+官方网址是www.taishanpic.com的保险公司是否为财产险公司？
+A. find_company_by_attr(attr=""注册资本"", value=""www.taishanpic.com"")
+B. search_company(keyword=""www.taishanpic.com"")
+C. find_company_by_attr(attr=""官方网址"", value=""www.taishanpic.com"")
+D. filter_companies(company_type=""www.taishanpic.com"")",官方网址是www.taishanpic.com的保险公司是否为财产险公司？,"find_company_by_attr(attr=""注册资本"", value=""www.taishanpic.com"")","search_company(keyword=""www.taishanpic.com"")","find_company_by_attr(attr=""官方网址"", value=""www.taishanpic.com"")","filter_companies(company_type=""www.taishanpic.com"")",,C
+"你是保险智能体的规划模块。本题为单选题，只有一个选项正确。可用工具清单见 tools 字段；所选工具的参数须使用清单中定义的枚举值或实体全称。请只输出选项字母。
+长城附加慕田峪两全保险是否支持保单借款，借款期限最长能有多久？
+A. get_product_detail(product_name=""长城附加慕田峪两全保险"", field=""保险责任"")
+B. get_product_detail(product_name=""长城附加慕田峪两"", field=""保险责任"")
+C. get_product_detail(product_name=""长城附加慕田峪两全保险"", field=""保险类型"")
+D. search_product(keyword=""长城附加慕田峪两全保险"")",长城附加慕田峪两全保险是否支持保单借款，借款期限最长能有多久？,"get_product_detail(product_name=""长城附加慕田峪两全保险"", field=""保险责任"")","get_product_detail(product_name=""长城附加慕田峪两"", field=""保险责任"")","get_product_detail(product_name=""长城附加慕田峪两全保险"", field=""保险类型"")","search_product(keyword=""长城附加慕田峪两全保险"")",,A
+"你是保险智能体的规划模块。本题为单选题，只有一个选项正确。可用工具清单见 tools 字段；所选工具的参数须使用清单中定义的枚举值或实体全称。请只输出选项字母。
+中煤财产保险是否注册资本为12.2亿元人民币？
+A. get_product_detail(product_name=""中煤财产保险"", field=""保险类型"")
+B. search_product(keyword=""保险"")
+C. get_product_detail(product_name=""中煤财产保险"", field=""保险责任"")
+D. search_product(keyword=""中煤财产保险"")",中煤财产保险是否注册资本为12.2亿元人民币？,"get_product_detail(product_name=""中煤财产保险"", field=""保险类型"")","search_product(keyword=""保险"")","get_product_detail(product_name=""中煤财产保险"", field=""保险责任"")","search_product(keyword=""中煤财产保险"")",,C
+"你是保险智能体的规划模块。本题为单选题，只有一个选项正确。可用工具清单见 tools 字段；所选工具的参数须使用清单中定义的枚举值或实体全称。请只输出选项字母。
+2015年成立且法定代表人为马明哲的保险公司的注册资本是多少？这些保险公司的经营范围是否涉及意外伤害险？
+A. get_company_detail(company_name=""2015年成立且法定代表人为马明哲的保险公司"", field=""总部地址"")
+B. search_company(keyword=""2015年成立且法定代表人为马明哲的保险公司"")
+C. get_company_detail(company_name=""2015年成"", field=""注册资本"")
+D. get_company_detail(company_name=""2015年成立且法定代表人为马明哲的保险公司"", field=""注册资本"")",2015年成立且法定代表人为马明哲的保险公司的注册资本是多少？这些保险公司的经营范围是否涉及意外伤害险？,"get_company_detail(company_name=""2015年成立且法定代表人为马明哲的保险公司"", field=""总部地址"")","search_company(keyword=""2015年成立且法定代表人为马明哲的保险公司"")","get_company_detail(company_name=""2015年成"", field=""注册资本"")","get_company_detail(company_name=""2015年成立且法定代表人为马明哲的保险公司"", field=""注册资本"")",,D
+"你是保险智能体的规划模块。本题为单选题，只有一个选项正确。可用工具清单见 tools 字段；所选工具的参数须使用清单中定义的枚举值或实体全称。请只输出选项字母。
+工程附加裂缝责任险属于哪类保险产品？其保险责任包括哪些内容？
+A. get_product_detail(product_name=""哪些内容"", field=""保险责任"")
+B. list_products_by_coverage(coverage=""哪些内容"")
+C. list_products_by_coverage(coverage=""意外伤害"")
+D. search_product(keyword=""哪些内容"")",工程附加裂缝责任险属于哪类保险产品？其保险责任包括哪些内容？,"get_product_detail(product_name=""哪些内容"", field=""保险责任"")","list_products_by_coverage(coverage=""哪些内容"")","list_products_by_coverage(coverage=""意外伤害"")","search_product(keyword=""哪些内容"")",,B
+"你是保险智能体的规划模块。本题为单选题，只有一个选项正确。可用工具清单见 tools 字段；所选工具的参数须使用清单中定义的枚举值或实体全称。请只输出选项字母。
+长城爱永随终身寿险保障的内容是否包括重大疾病？这款产品是面向哪些人群的？该公司编号是多少？
+A. list_products_by_coverage(coverage=""意外伤害"")
+B. list_products_by_coverage(coverage=""重大疾病"")
+C. search_product(keyword=""重大疾病"")
+D. get_product_detail(product_name=""重大疾病"", field=""保险责任"")",长城爱永随终身寿险保障的内容是否包括重大疾病？这款产品是面向哪些人群的？该公司编号是多少？,"list_products_by_coverage(coverage=""意外伤害"")","list_products_by_coverage(coverage=""重大疾病"")","search_product(keyword=""重大疾病"")","get_product_detail(product_name=""重大疾病"", field=""保险责任"")",,B
