@@ -11,11 +11,11 @@
 
 ---
 
-**版本** v3.0 · **计划发布日期** 2026 年 11 月 28 日 · **全量题库** 22,073 道
+**版本** v3.0 · **发布日期** 2026 年 11 月 28 日 · **全量题库** 22,073 道
 
-**📖 文档** · [简体中文](./README.md) · [English](./README_EN.md) · [v3.0 测评报告](./docs/v3/report_v3_zh_CN.md) · [300 题公开样本](./cufeinse/v3/README.md)
+**📖 文档** · [简体中文](./README.md) · [English v3.0](./README_EN.md)
 
-**历史版本** · [v2.0 文档](./docs/v2/overview_zh_CN.md) · [v2.0 测评报告](./docs/v2/report_v2_zh_CN.md) · [v1.0 文档](./docs/v1/README_zh_CN.md)
+**历史版本** · [v2.0 文档](./docs/v2/overview_zh_CN.md) · [v2.0 测评报告](./docs/v2/report_v2_zh_CN.md) · [v1.0 文档](./docs/v1/README_zh_CN.md) · [v1.0 测评报告](./docs/v1/report_v1_zh_CN.md)
 
 </div>
 

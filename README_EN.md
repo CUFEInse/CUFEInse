@@ -11,11 +11,11 @@
 
 ---
 
-**Version** v3.0 · **Planned release** November 28, 2026 · **Full Corpus** 22,073 questions
+**Version** v3.0 · **Release date** November 28, 2026 · **Full Corpus** 22,073 questions
 
-**Documentation** · [简体中文](./README.md) · [English](./README_EN.md) · [v3.0 Evaluation Report](./docs/v3/report_v3_EN.md) · [300-question public sample](./cufeinse/v3/README.md)
+**Documentation** · [简体中文](./README.md) · [English v3.0](./README_EN.md)
 
-**Previous versions** · [v2.0 Documentation](./docs/v2/overview_en.md) · [v2.0 Evaluation Report (Chinese)](./docs/v2/report_v2_zh_CN.md) · [v1.0 Documentation](./docs/v1/README_EN.md)
+**Previous versions** · [v2.0 Documentation](./docs/v2/overview_en.md) · [v2.0 Evaluation Report (Chinese)](./docs/v2/report_v2_zh_CN.md) · [v1.0 Documentation](./docs/v1/README_EN.md) · [v1.0 Evaluation Report](./docs/v1/report_v1_en.md)
 
 </div>
 
